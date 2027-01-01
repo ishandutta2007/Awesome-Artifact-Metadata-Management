@@ -63,117 +63,77 @@ The global artifact and metadata management market (spanning enterprise data cat
 
 ## Open-Source GitHub Projects
 
+- **[Trivy (Aqua Security)](https://github.com/aquasecurity/trivy)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
+  Comprehensive open-source security and metadata scanner generating CycloneDX/SPDX SBOMs, vulnerability reports, and misconfiguration metadata across containers, filesystems, and Git repositories.
 
-
-- **[DataHub](https://github.com)**  
-
-  Leading open-source metadata platform featuring a schema-first Metadata Graph, real-time streaming ingestion, end-to-end data/ML lineage, and native MCP server integration.
-
-
-
-- **[OpenMetadata](https://github.com)**  
-
-  Unified open-source metadata, discovery, and governance platform built on JSON Schemas supporting 80+ connectors, ML model entities, lineage graphs, and custom property extensions.
-
-
-
-- **[Amundsen](https://github.com)**  
-
-  Popular open-source data discovery and metadata engine powered by Neo4j/Atlas that indexes dataset schemas, ownership, popularity scores, and lineage for engineering teams.
-
-
-
-- **[Harbor (OCI Artifact & Attestation Metadata)](https://github.com)**  
-
-  CNCF graduated open-source OCI registry storing rich artifact metadata, SBOM attachments, Cosign signatures, Trivy scan reports, and OCI referrer graphs.
-
-
-
-- **[GUAC (Graph for Understanding Artifact Composition)](https://github.com)**  
-
-  Open-source supply-chain metadata graph (supported by Google, Kusari, and OpenSSF) aggregating SBOMs, SLSA attestations, VEX documents, and OCI metadata for rapid dependency queries.
-
-
-
-- **[Grafeas](https://github.com)**  
-
-  Open-source artifact metadata API specification and server designed to store, query, and audit software supply-chain metadata such as build details, vulnerabilities, and cryptographic attestations.
-
-
-
-- **[Apache Atlas](https://github.com)**  
-
-  Extensible open-source metadata management and governance framework providing rich type systems, classification propagation, and lineage tracking across enterprise data ecosystems.
-
-
-
-- **[Apache Gravitino (Incubating)](https://github.com)**  
-
-  High-performance, geo-distributed open-source metadata lake unifying relational tables, unstructured filesets, messaging topics, and AI/ML model metadata under one catalog.
-
-
-
-- **[Egeria (LF AI & Data)](https://github.com)**  
-
-  Open-source metadata standard and synchronization engine enabling automated peer-to-peer metadata exchange across heterogeneous catalogs, repositories, and DevOps tools.
-
-
-
-- **[OpenLineage & Marquez](https://github.com)**  
-
-  Open-source metadata service implementing the OpenLineage standard to collect, version, and visualize job, dataset, and artifact lineage across CI/CD and data pipelines.
-
-
-
-- **[ORAS (OCI Registry As Storage)](https://github.com)**  
-
-  CNCF open-source CLI and SDKs for attaching arbitrary JSON metadata, SBOMs, and signatures to container images and AI artifacts via OCI 1.1 Referrers API.
-
-
-
-- **[in-toto](https://github.com)**  
-
-  CNCF graduated open-source framework for capturing and cryptographically verifying end-to-end software supply-chain metadata across every build, test, and packaging step.
-
-
-
-- **[Dependency-Track (OWASP)](https://github.com)**  
-
-  Intelligent open-source Component Analysis platform that ingests, indexes, and continuously monitors CycloneDX/SPDX SBOM metadata across artifact portfolios.
-
-
-
-- **[Apicurio Registry](https://github.com)**  
-
-  Open-source metadata and schema registry for storing, versioning, and validating OpenAPI, AsyncAPI, Avro, Protobuf, and JSON Schema artifacts with rule-based compatibility checks.
-
-
-
-- **[KitOps (ModelKits)](https://github.com)**  
-
-  Open-source OCI packaging standard (`Kitfile`) that embeds structured YAML metadata alongside model weights, datasets, and code into a single verifiable registry artifact.
-
-
-
-- **[MLflow Tracking & Model Registry](https://github.com)**  
-
+- **[MLflow Tracking & Model Registry](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Open-source MLOps metadata store tracking model parameters, metrics, dataset digests, signatures, tags, and artifact lineage across experiments and production stages.
 
+- **[Harbor (OCI Artifact & Attestation Metadata)](https://github.com/goharbor/harbor)** [![GitHub stars](https://img.shields.io/github/stars/goharbor/harbor?style=social&color=white)](https://github.com/goharbor/harbor/stargazers)  
+  CNCF graduated open-source OCI registry storing rich artifact metadata, SBOM attachments, Cosign signatures, Trivy scan reports, and OCI referrer graphs.
 
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+  Unified open-source metadata, discovery, and governance platform built on JSON Schemas supporting 80+ connectors, ML model entities, lineage graphs, and custom property extensions.
 
-### Additional Strong Open-Source Options
+- **[DVC (Data Version Control)](https://github.com/iterative/dvc)** [![GitHub stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
+  Git-tracked `.dvc` metadata pointers linking large datasets and model binaries to reproducible pipeline stages and remote object storage.
 
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+  Leading open-source metadata platform featuring a schema-first Metadata Graph, real-time streaming ingestion, end-to-end data/ML lineage, and native MCP server integration.
 
+- **[Syft (Anchore)](https://github.com/anchore/syft)** [![GitHub stars](https://img.shields.io/github/stars/anchore/syft?style=social&color=white)](https://github.com/anchore/syft/stargazers)  
+  CLI tool and Go library for extracting deep package and file metadata from container images and filesystems into CycloneDX/SPDX SBOMs.
 
-- **[Syft (Anchore)](https://github.com)** for extracting deep package and file metadata from container images and filesystems into CycloneDX/SPDX SBOMs.
+- **[Cosign (Sigstore)](https://github.com/sigstore/cosign)** [![GitHub stars](https://img.shields.io/github/stars/sigstore/cosign?style=social&color=white)](https://github.com/sigstore/cosign/stargazers)  
+  Container signing and verification tool for storing verifiable SBOMs and SLSA provenance metadata directly alongside OCI artifacts.
 
-- **[Cosign (Sigstore)](https://github.com)** for signing OCI artifacts and storing verifiable SBOM and SLSA provenance metadata directly alongside images.
+- **[lakeFS](https://github.com/treeverse/lakeFS)** [![GitHub stars](https://img.shields.io/github/stars/treeverse/lakeFS?style=social&color=white)](https://github.com/treeverse/lakeFS/stargazers)  
+  Open-source data version control for object storage providing Git-like branching, commit metadata, and immutable data/artifact lineage for data lakes and AI pipelines.
 
-- **[DVC (Data Version Control)](https://github.com)** for Git-tracked `.dvc` metadata pointers linking large datasets and model binaries to reproducible pipeline stages.
+- **[Amundsen](https://github.com/amundsen-io/amundsen)** [![GitHub stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
+  Popular open-source data discovery and metadata engine powered by Neo4j/Atlas that indexes dataset schemas, ownership, popularity scores, and lineage for engineering teams.
 
-- **[Pulp Project](https://github.com)** for managing immutable repository versions and rich package metadata across RPM, DEB, PyPI, Container, and File artifacts.
+- **[Dependency-Track (OWASP)](https://github.com/DependencyTrack/dependency-track)** [![GitHub stars](https://img.shields.io/github/stars/DependencyTrack/dependency-track?style=social&color=white)](https://github.com/DependencyTrack/dependency-track/stargazers)  
+  Intelligent open-source Component Analysis platform that ingests, indexes, and continuously monitors CycloneDX/SPDX SBOM metadata across artifact portfolios.
 
-- **[Sonatype Nexus Repository OSS](https://github.com)** for self-hosted binary repository management with searchable component attributes and REST metadata APIs.
+- **[Apache Gravitino (Incubating)](https://github.com/apache/gravitino)** [![GitHub stars](https://img.shields.io/github/stars/apache/gravitino?style=social&color=white)](https://github.com/apache/gravitino/stargazers)  
+  High-performance, geo-distributed open-source metadata lake unifying relational tables, unstructured filesets, messaging topics, and AI/ML model metadata under one catalog.
+
+- **[Sonatype Nexus Repository OSS](https://github.com/sonatype/nexus-public)** [![GitHub stars](https://img.shields.io/github/stars/sonatype/nexus-public?style=social&color=white)](https://github.com/sonatype/nexus-public/stargazers)  
+  Self-hosted binary repository management with searchable component attributes, format-specific metadata, and REST metadata APIs.
+
+- **[ORAS (OCI Registry As Storage)](https://github.com/oras-project/oras)** [![GitHub stars](https://img.shields.io/github/stars/oras-project/oras?style=social&color=white)](https://github.com/oras-project/oras/stargazers)  
+  CNCF open-source CLI and SDKs for attaching arbitrary JSON metadata, SBOMs, and signatures to container images and AI artifacts via OCI 1.1 Referrers API.
+
+- **[OpenLineage & Marquez](https://github.com/MarquezProject/marquez)** [![GitHub stars](https://img.shields.io/github/stars/MarquezProject/marquez?style=social&color=white)](https://github.com/MarquezProject/marquez/stargazers)  
+  Open-source metadata service implementing the OpenLineage standard to collect, version, and visualize job, dataset, and artifact lineage across CI/CD and data pipelines.
+
+- **[Apache Atlas](https://github.com/apache/atlas)** [![GitHub stars](https://img.shields.io/github/stars/apache/atlas?style=social&color=white)](https://github.com/apache/atlas/stargazers)  
+  Extensible open-source metadata management and governance framework providing rich type systems, classification propagation, and lineage tracking across enterprise data ecosystems.
+
+- **[GUAC (Graph for Understanding Artifact Composition)](https://github.com/guacsec/guac)** [![GitHub stars](https://img.shields.io/github/stars/guacsec/guac?style=social&color=white)](https://github.com/guacsec/guac/stargazers)  
+  Open-source supply-chain metadata graph (supported by Google, Kusari, and OpenSSF) aggregating SBOMs, SLSA attestations, VEX documents, and OCI metadata for rapid dependency queries.
+
+- **[Grafeas](https://github.com/grafeas/grafeas)** [![GitHub stars](https://img.shields.io/github/stars/grafeas/grafeas?style=social&color=white)](https://github.com/grafeas/grafeas/stargazers)  
+  Open-source artifact metadata API specification and server designed to store, query, and audit software supply-chain metadata such as build details, vulnerabilities, and cryptographic attestations.
+
+- **[KitOps (ModelKits)](https://github.com/kitops-ml/kitops)** [![GitHub stars](https://img.shields.io/github/stars/kitops-ml/kitops?style=social&color=white)](https://github.com/kitops-ml/kitops/stargazers)  
+  Open-source OCI packaging standard (`Kitfile`) that embeds structured YAML metadata alongside model weights, datasets, and code into a single verifiable registry artifact.
+
+- **[Rekor (Sigstore)](https://github.com/sigstore/rekor)** [![GitHub stars](https://img.shields.io/github/stars/sigstore/rekor?style=social&color=white)](https://github.com/sigstore/rekor/stargazers)  
+  Immutable, tamper-resistant transparency log for storing cryptographic artifact metadata, signatures, and software supply-chain attestations.
+
+- **[in-toto](https://github.com/in-toto/in-toto)** [![GitHub stars](https://img.shields.io/github/stars/in-toto/in-toto?style=social&color=white)](https://github.com/in-toto/in-toto/stargazers)  
+  CNCF graduated open-source framework for capturing and cryptographically verifying end-to-end software supply-chain metadata across every build, test, and packaging step.
+
+- **[Apicurio Registry](https://github.com/Apicurio/apicurio-registry)** [![GitHub stars](https://img.shields.io/github/stars/Apicurio/apicurio-registry?style=social&color=white)](https://github.com/Apicurio/apicurio-registry/stargazers)  
+  Open-source metadata and schema registry for storing, versioning, and validating OpenAPI, AsyncAPI, Avro, Protobuf, and JSON Schema artifacts with rule-based compatibility checks.
+
+- **[Egeria (LF AI & Data)](https://github.com/odpi/egeria)** [![GitHub stars](https://img.shields.io/github/stars/odpi/egeria?style=social&color=white)](https://github.com/odpi/egeria/stargazers)  
+  Open-source metadata standard and synchronization engine enabling automated peer-to-peer metadata exchange across heterogeneous catalogs, repositories, and DevOps tools.
+
+- **[Pulp Project](https://github.com/pulp/pulpcore)** [![GitHub stars](https://img.shields.io/github/stars/pulp/pulpcore?style=social&color=white)](https://github.com/pulp/pulpcore/stargazers)  
+  Open-source platform for managing immutable repository versions and rich package metadata across RPM, DEB, PyPI, Container, and File artifacts.
 
 
 
