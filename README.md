@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global artifact and metadata management market (spanning enterprise data catalogs, software supply-chain security, and binary repositories) is estimated at **$12B–$15B+ in 2026–2027**, driven by AI/ML governance, SBOM mandates, and cloud-native DevSecOps adoption. The sector is **moderately fragmented**, with hyperscalers and incumbents (Google, Databricks, JFrog, Collibra) dominating enterprise suites while specialized active-metadata and supply-chain startups (Atlan, Cloudsmith, Acryl Data) compete on developer experience and open standards.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
