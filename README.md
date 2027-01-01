@@ -1,18 +1,14 @@
-# Awesome-Artifact-Metadata-Management
+# Awesome Artifact Metadata Management
 
-## Top Artifact Metadata Management Ecosystem
+## Top Artifact Metadata Management Platforms, SBOM Catalogs & Supply-Chain Lineage Tools
 
+**Curated Directory of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
 
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Artifact Metadata Management, Provenance & Supply-Chain Lineage, SBOM/AI-BOM Catalogs & Schema Registries*  
+*Focused on Artifact Metadata Management, Software Supply-Chain Provenance & Lineage, SBOM/AI-BOM Catalogs, OCI Registries & Schema Registries*  
 
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Artifact Metadata Management**. These tools capture, index, query, and govern rich metadata across software binaries, container images, ML models, training datasets, and CI/CD pipelines—connecting build provenance, SBOM/AI-BOM inventories, cryptographic attestations, vulnerability scan results, ownership, and end-to-end lineage.
+This repository curates the leading **SaaS platforms** and **open-source projects** for **Artifact Metadata Management**. These tools capture, index, query, and govern rich metadata across software binaries, container images, ML models, training datasets, and CI/CD pipelines—connecting build provenance, SBOM/AI-BOM inventories, cryptographic attestations, vulnerability scan results, ownership, and end-to-end data & software lineage.
 
 
 
