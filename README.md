@@ -26,7 +26,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -38,11 +38,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global artifact and metadata management market (spanning enterprise data catalogs, software supply-chain security, and binary repositories) is estimated at **$12B–$15B+ in 2026–2027**, driven by AI/ML governance, SBOM mandates, and cloud-native DevSecOps adoption. The sector is **moderately fragmented**, with hyperscalers and incumbents (Google, Databricks, JFrog, Collibra) dominating enterprise suites while specialized active-metadata and supply-chain startups (Atlan, Cloudsmith, Acryl Data) compete on developer experience and open standards.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -59,7 +59,7 @@ The global artifact and metadata management market (spanning enterprise data cat
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Trivy (Aqua Security)](https://github.com/aquasecurity/trivy)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
   Comprehensive open-source security and metadata scanner generating CycloneDX/SPDX SBOMs, vulnerability reports, and misconfiguration metadata across containers, filesystems, and Git repositories.
@@ -139,7 +139,7 @@ The global artifact and metadata management market (spanning enterprise data cat
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -157,7 +157,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
