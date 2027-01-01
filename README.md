@@ -170,3 +170,7 @@ Star the repo if you find it useful!
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 
 - Artifact metadata management relies on automated CI/CD instrumentation (such as OpenLineage, SLSA provenance, and SBOM generation) to prevent metadata drift; manually maintained catalogs quickly become stale without pipeline integration.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Artifact-Metadata-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Artifact-Metadata-Management&type=date&legend=top-left)
