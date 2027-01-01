@@ -1,3 +1,5 @@
+![Awesome Artifact Metadata Management Banner](assets/banner.svg)
+
 # Awesome Artifact Metadata Management
 
 ## Top Artifact Metadata Management Platforms, SBOM Catalogs & Supply-Chain Lineage Tools
